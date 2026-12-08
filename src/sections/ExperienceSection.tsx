@@ -6,9 +6,29 @@ import SectionHeading from '@/components/SectionHeading'
 
 gsap.registerPlugin(ScrollTrigger)
 
-const entries = [
+type Entry = {
+  side: 'left' | 'right'
+  type: string
+  typeColor: string
+  date: string
+  title: string
+  description: string
+  link?: { href: string; label: string }
+}
+
+const entries: Entry[] = [
+  {
+    side: 'left',
+    type: 'Startup',
+    typeColor: 'text-cyan',
+    date: '2026 – Present',
+    title: 'Founder — Altrion',
+    description:
+      'Founded Altrion, a platform that helps undergraduate engineers pick a track (ML, VLSI, Robotics, Embedded) and build a real, resume-ready project with weekly milestones, an AI tutor and mentor review. Built the website and student portal end to end; Winter Cohort 01 runs Dec 2026 – Jan 2027.',
+    link: { href: 'https://altrionhq.vercel.app', label: 'altrionhq.vercel.app' },
+  },
     {
-    side: 'left' as const,
+    side: 'right' as const,
     type: 'Research' as const,
     typeColor: 'text-purple-accent',
     date: 'Aug 2026 – Present',
@@ -17,7 +37,7 @@ const entries = [
       'Deep Learning based Virtual Staining of Pathological Images',
   },
   {
-    side: 'right' as const,
+    side: 'left' as const,
     type: 'Research' as const,
     typeColor: 'text-purple-accent',
     date: 'May 2026 – Aug 2026',
@@ -26,7 +46,7 @@ const entries = [
       'Developing improved deep learning-based models for realistic image reconstruction and inpainting. Exploring convolutional and attention-based architectures to enhance quality on corrupted or masked image regions.',
   },
   {
-    side: 'left' as const,
+    side: 'right' as const,
     type: 'Leadership' as const,
     typeColor: 'text-green-accent',
     date: 'Apr 2025 – Present',
@@ -35,7 +55,7 @@ const entries = [
       'Coordinated technical events and supported hands-on training sessions. Developed leadership, teamwork, and problem-solving skills through collaborative club activities.',
   },
   {
-    side: 'right' as const,
+    side: 'left' as const,
     type: 'Education' as const,
     typeColor: 'text-blue-accent',
     date: '2025 – Present',
@@ -44,7 +64,7 @@ const entries = [
       'NIT Andhra Pradesh. Bridging software intelligence with hardware engineering through coursework in deep learning, computer vision, and autonomous systems.',
   },
   {
-    side: 'left' as const,
+    side: 'right' as const,
     type: 'Education' as const,
     typeColor: 'text-blue-accent',
     date: '2024 – Present',
@@ -192,6 +212,18 @@ export default function ExperienceSection() {
                   <p className="mt-2 text-sm text-text-secondary leading-[1.6]">
                     {entry.description}
                   </p>
+
+                  {/* Link */}
+                  {entry.link && (
+                    <a
+                      href={entry.link.href}
+                      target="_blank"
+                      rel="noopener"
+                      className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-cyan hover:underline"
+                    >
+                      {entry.link.label} ↗
+                    </a>
+                  )}
                 </div>
               </div>
             </div>
