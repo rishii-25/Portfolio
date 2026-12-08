@@ -49,21 +49,8 @@ export default function HeroSection() {
           Building intelligent systems at the intersection of Artificial Intelligence, VLSI Design, Embedded Systems, and Semiconductor Technologies.
         </p>
 
-        {/* Action Buttons */}
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-          <button
-            onClick={() => handleScrollTo('#projects')}
-            className="px-7 py-3 bg-cyan text-bg-dark font-sans font-semibold text-sm rounded-button hover:bg-[#33DDFF] hover:shadow-[0_0_20px_rgba(0,212,255,0.3)] hover:-translate-y-px transition-all duration-200"
-          >
-            View My Work
-          </button>
-          <a
-            href="/assets/resume_oct.pdf"
-            download
-            className="px-7 py-3 bg-transparent border border-border-custom text-text-primary font-sans font-semibold text-sm rounded-button hover:border-cyan hover:text-cyan transition-all duration-200"
-          >
-            Download Resume
-          </a>
+        {/* Action Buttons: Altrion on top, the two main actions below */}
+        <div className="mt-8 flex flex-col items-center gap-4">
           <a
             href="https://altrionhq.vercel.app"
             target="_blank"
@@ -77,6 +64,21 @@ export default function HeroSection() {
             </svg>
             Altrion
           </a>
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            <button
+              onClick={() => handleScrollTo('#projects')}
+              className="px-7 py-3 bg-cyan text-bg-dark font-sans font-semibold text-sm rounded-button hover:bg-[#33DDFF] hover:shadow-[0_0_20px_rgba(0,212,255,0.3)] hover:-translate-y-px transition-all duration-200"
+            >
+              View My Work
+            </button>
+            <a
+              href="/assets/resume_oct.pdf"
+              download
+              className="px-7 py-3 bg-transparent border border-border-custom text-text-primary font-sans font-semibold text-sm rounded-button hover:border-cyan hover:text-cyan transition-all duration-200"
+            >
+              Download Resume
+            </a>
+          </div>
         </div>
 
         {/* Social Links Row */}
