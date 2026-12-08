@@ -64,6 +64,19 @@ export default function HeroSection() {
           >
             Download Resume
           </a>
+          <a
+            href="https://altrionhq.vercel.app"
+            target="_blank"
+            rel="noopener"
+            className="inline-flex items-center gap-2 px-7 py-3 bg-transparent border border-border-custom text-text-primary font-sans font-semibold text-sm rounded-button hover:border-cyan hover:text-cyan transition-all duration-200"
+          >
+            <svg width="16" height="16" viewBox="0 0 100 100" aria-hidden="true">
+              <polygon points="6,92 40,8 50,8 50,38 28,92" fill="#93C5FD" />
+              <polygon points="50,8 60,8 94,92 72,92 50,38" fill="#2563EB" />
+              <polygon points="50,60 58,70 50,80 42,70" fill="#fff" />
+            </svg>
+            Altrion
+          </a>
         </div>
 
         {/* Social Links Row */}
